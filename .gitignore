@@ -6,3 +6,8 @@ node_modules
 # CDK asset staging directory
 .cdk.staging
 cdk.out
+cdk.context.json
+
+# webapp (Next.js)
+webapp/.next
+webapp/next-env.d.ts
